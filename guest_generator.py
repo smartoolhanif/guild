@@ -61,8 +61,8 @@ class Config:
     }
 
     BRAND = "BR"
-    PASSWORD_PREFIX = "HANIF"
-    NICK_PREFIX = "HANIF"
+    PASSWORD_PREFIX = "HAN"
+    NICK_PREFIX = "HAN"
 
 
 # Regional IP pools for authentic MajorLogin registration
